@@ -1,147 +1,147 @@
 {
-  "updated": "2026-11-28T15:19:37.432101+00:00",
+  "updated": "2026-11-29T15:22:07.420203+00:00",
   "sources": {
     "Binance": [
       {
-        "symbol": "ACE",
-        "price": 0.091,
-        "change24h": 25.172,
-        "volume24h": 11245752.84622,
+        "symbol": "PARTI",
+        "price": 0.0418,
+        "change24h": 20.809,
+        "volume24h": 10266673.00534,
         "marketCap": null
       },
       {
         "symbol": "THE",
-        "price": 0.029,
-        "change24h": 12.403,
-        "volume24h": 11047693.42179,
-        "marketCap": null
-      },
-      {
-        "symbol": "SKY",
-        "price": 0.05063,
-        "change24h": 11.373,
-        "volume24h": 6818078.42245,
-        "marketCap": null
-      },
-      {
-        "symbol": "SNXXB",
-        "price": 1.91,
-        "change24h": 9.77,
-        "volume24h": 3463060.1485,
-        "marketCap": null
-      },
-      {
-        "symbol": "NIGHT",
-        "price": 0.05297,
-        "change24h": 9.623,
-        "volume24h": 7301610.17834,
-        "marketCap": null
-      },
-      {
-        "symbol": "SENT",
-        "price": 0.0243,
-        "change24h": 8.385,
-        "volume24h": 6575060.85709,
+        "price": 0.0328,
+        "change24h": 13.103,
+        "volume24h": 6395292.12959,
         "marketCap": null
       },
       {
         "symbol": "ROBO",
-        "price": 0.00323,
-        "change24h": 8.027,
-        "volume24h": 4544338.22813,
+        "price": 0.00367,
+        "change24h": 11.89,
+        "volume24h": 2958851.27564,
         "marketCap": null
       },
       {
-        "symbol": "DODO",
-        "price": 0.04199,
-        "change24h": 5.609,
-        "volume24h": 2279495.015513,
+        "symbol": "LISTA",
+        "price": 0.1037,
+        "change24h": 10.554,
+        "volume24h": 4185520.30922,
+        "marketCap": null
+      },
+      {
+        "symbol": "KORUB",
+        "price": 6.6,
+        "change24h": 10.368,
+        "volume24h": 5991927.2,
+        "marketCap": null
+      },
+      {
+        "symbol": "ESP",
+        "price": 0.07127,
+        "change24h": 9.629,
+        "volume24h": 2876706.31904,
+        "marketCap": null
+      },
+      {
+        "symbol": "SENT",
+        "price": 0.02614,
+        "change24h": 8.195,
+        "volume24h": 4874285.87562,
+        "marketCap": null
+      },
+      {
+        "symbol": "OP",
+        "price": 0.0717,
+        "change24h": 5.596,
+        "volume24h": 14952878.604972,
         "marketCap": null
       },
       {
         "symbol": "SOXLB",
-        "price": 36.01,
-        "change24h": 5.539,
-        "volume24h": 26611861.15693,
+        "price": 38.09,
+        "change24h": 5.571,
+        "volume24h": 23229257.34821,
         "marketCap": null
       },
       {
-        "symbol": "SNDKB",
-        "price": 85.28,
-        "change24h": 5.258,
-        "volume24h": 5070607.045,
+        "symbol": "HEI",
+        "price": 0.0823,
+        "change24h": 4.707,
+        "volume24h": 2648399.27016,
         "marketCap": null
       }
     ],
     "KuCoin": [
       {
-        "symbol": "O",
-        "price": 1.20572,
-        "change24h": 78.8,
-        "volume24h": 3156000.206538,
-        "marketCap": null
-      },
-      {
         "symbol": "EVAA",
-        "price": 2.0945,
-        "change24h": 64.14,
-        "volume24h": 15013479.03371,
-        "marketCap": null
-      },
-      {
-        "symbol": "IDOL",
-        "price": 0.01905,
-        "change24h": 27.16,
-        "volume24h": 2022491.504024,
-        "marketCap": null
-      },
-      {
-        "symbol": "ELSA",
-        "price": 0.10363,
-        "change24h": 19.919999999999998,
-        "volume24h": 3137427.381388,
+        "price": 4.6546,
+        "change24h": 124.4,
+        "volume24h": 35232884.524686,
         "marketCap": null
       },
       {
         "symbol": "INFI",
-        "price": 0.0553,
-        "change24h": 17.16,
-        "volume24h": 2663811.877014,
+        "price": 0.07,
+        "change24h": 26.58,
+        "volume24h": 3521942.50225,
+        "marketCap": null
+      },
+      {
+        "symbol": "ELSA",
+        "price": 0.11585,
+        "change24h": 12.06,
+        "volume24h": 14379238.452644,
+        "marketCap": null
+      },
+      {
+        "symbol": "KNTQ",
+        "price": 0.2058,
+        "change24h": 9.46,
+        "volume24h": 3587851.248488,
         "marketCap": null
       },
       {
         "symbol": "NIGHT",
-        "price": 0.05301,
-        "change24h": 9.68,
-        "volume24h": 2096888.911172,
+        "price": 0.05452,
+        "change24h": 3.1,
+        "volume24h": 2541884.3325573355,
         "marketCap": null
       },
       {
-        "symbol": "XMR",
-        "price": 433.18,
-        "change24h": 3.7800000000000002,
-        "volume24h": 48738639.58718,
+        "symbol": "BDX",
+        "price": 0.06103,
+        "change24h": 2.93,
+        "volume24h": 3582343.531816584,
         "marketCap": null
       },
       {
-        "symbol": "ANTX",
-        "price": 91.62,
-        "change24h": 2.71,
-        "volume24h": 3216295.57126,
+        "symbol": "PEPE",
+        "price": 3.501e-06,
+        "change24h": 2.8400000000000003,
+        "volume24h": 10737775.510864748,
         "marketCap": null
       },
       {
-        "symbol": "AKE",
-        "price": 0.0010834,
-        "change24h": 2.16,
-        "volume24h": 2099940.652672,
+        "symbol": "DOGE",
+        "price": 0.05805,
+        "change24h": 2.6100000000000003,
+        "volume24h": 9559644.144478597,
         "marketCap": null
       },
       {
-        "symbol": "WIF",
-        "price": 0.1398,
-        "change24h": 1.96,
-        "volume24h": 6763176.31727708,
+        "symbol": "PIEVERSE",
+        "price": 3.8384,
+        "change24h": 2.5,
+        "volume24h": 14380572.685824,
+        "marketCap": null
+      },
+      {
+        "symbol": "NVDAON",
+        "price": 151.65,
+        "change24h": 2.41,
+        "volume24h": 6273461.81472,
         "marketCap": null
       }
     ]
