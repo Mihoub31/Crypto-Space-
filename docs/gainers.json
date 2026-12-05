@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-04T14:35:47.179999+00:00",
+  "updated": "2026-12-05T15:26:12.154634+00:00",
   "sources": {
     "Binance": [
       {
-        "symbol": "BIGTIME",
-        "price": 0.00526,
-        "change24h": 29.877,
-        "volume24h": 4299105.49781,
+        "symbol": "STRK",
+        "price": 0.04722,
+        "change24h": 37.347,
+        "volume24h": 43471560.2679459,
+        "marketCap": null
+      },
+      {
+        "symbol": "MEME",
+        "price": 0.000468,
+        "change24h": 27.174,
+        "volume24h": 17202870.996842,
+        "marketCap": null
+      },
+      {
+        "symbol": "CKB",
+        "price": 0.001192,
+        "change24h": 24.556,
+        "volume24h": 10963458.406864,
         "marketCap": null
       },
       {
         "symbol": "ACT",
-        "price": 0.0077,
-        "change24h": 16.667,
-        "volume24h": 4577290.734935,
+        "price": 0.00922,
+        "change24h": 21.316,
+        "volume24h": 7394771.424775,
         "marketCap": null
       },
       {
-        "symbol": "INIT",
-        "price": 0.11619,
-        "change24h": 14.495,
-        "volume24h": 8174070.958772,
+        "symbol": "ALGO",
+        "price": 0.1164,
+        "change24h": 17.576,
+        "volume24h": 34421766.6758,
         "marketCap": null
       },
       {
-        "symbol": "ZEC",
-        "price": 923.39,
-        "change24h": 9.037,
-        "volume24h": 500983601.60227,
+        "symbol": "\u5e01\u5b89\u4eba\u751f",
+        "price": 0.4816,
+        "change24h": 11.147,
+        "volume24h": 6293498.41078,
         "marketCap": null
       },
       {
-        "symbol": "ONE",
-        "price": 0.000947,
-        "change24h": 7.127,
-        "volume24h": 3033991.9971357,
-        "marketCap": null
-      },
-      {
-        "symbol": "RARE",
-        "price": 0.0111,
-        "change24h": 5.916,
-        "volume24h": 3381633.430371,
-        "marketCap": null
-      },
-      {
-        "symbol": "SOXSB",
-        "price": 45.25,
-        "change24h": 5.675,
-        "volume24h": 16120389.3694,
-        "marketCap": null
-      },
-      {
-        "symbol": "FF",
-        "price": 0.09006,
-        "change24h": 4.855,
-        "volume24h": 2326153.083379,
-        "marketCap": null
-      },
-      {
-        "symbol": "MMT",
-        "price": 0.1116,
-        "change24h": 3.621,
-        "volume24h": 3849758.31154,
+        "symbol": "SNXXB",
+        "price": 2.77,
+        "change24h": 10.8,
+        "volume24h": 7343776.2348,
         "marketCap": null
       },
       {
         "symbol": "ANTB",
-        "price": 123.0,
-        "change24h": 3.379,
-        "volume24h": 26124643.66748,
+        "price": 128.43,
+        "change24h": 10.401,
+        "volume24h": 17948738.91902,
+        "marketCap": null
+      },
+      {
+        "symbol": "EUL",
+        "price": 0.819,
+        "change24h": 7.905,
+        "volume24h": 6161623.74068,
+        "marketCap": null
+      },
+      {
+        "symbol": "PROM",
+        "price": 3.842,
+        "change24h": 5.203,
+        "volume24h": 2710837.06344,
         "marketCap": null
       }
     ],
     "KuCoin": [
       {
-        "symbol": "IDOL",
-        "price": 0.02495,
-        "change24h": 26.900000000000002,
-        "volume24h": 2248706.443912,
+        "symbol": "O",
+        "price": 0.95457,
+        "change24h": 45.51,
+        "volume24h": 2502826.37161,
         "marketCap": null
       },
       {
-        "symbol": "SWARM",
-        "price": 0.12025,
-        "change24h": 26.229999999999997,
-        "volume24h": 2315689.707216,
+        "symbol": "STRK",
+        "price": 0.04838,
+        "change24h": 40.39,
+        "volume24h": 3364081.279476575,
         "marketCap": null
       },
       {
-        "symbol": "KNTQ",
-        "price": 0.2182,
-        "change24h": 13.4,
-        "volume24h": 4158851.50419,
+        "symbol": "ALGO",
+        "price": 0.1164,
+        "change24h": 17.57,
+        "volume24h": 5560037.320525,
         "marketCap": null
       },
       {
         "symbol": "SNDKX",
-        "price": 100.68,
-        "change24h": 8.57,
-        "volume24h": 3772779.30668,
+        "price": 103.64,
+        "change24h": 5.18,
+        "volume24h": 5545639.44046,
         "marketCap": null
       },
       {
-        "symbol": "ZEC",
-        "price": 923.241,
-        "change24h": 8.110000000000001,
-        "volume24h": 144215365.53488454,
-        "marketCap": null
-      },
-      {
-        "symbol": "BDX",
-        "price": 0.07204,
-        "change24h": 7.180000000000001,
-        "volume24h": 3258025.726115658,
-        "marketCap": null
-      },
-      {
-        "symbol": "XDC",
-        "price": 0.0265,
-        "change24h": 6.63,
-        "volume24h": 3695847.920558284,
+        "symbol": "VVV",
+        "price": 23.036,
+        "change24h": 4.02,
+        "volume24h": 2973898.13,
         "marketCap": null
       },
       {
         "symbol": "FIGHT",
-        "price": 0.021927,
-        "change24h": 5.6000000000000005,
-        "volume24h": 2150609.25583,
+        "price": 0.022047,
+        "change24h": 3.4000000000000004,
+        "volume24h": 3196633.268902,
         "marketCap": null
       },
       {
-        "symbol": "GOOGLX",
-        "price": 293.97,
-        "change24h": 2.3,
-        "volume24h": 5753622.0861,
+        "symbol": "PIEVERSE",
+        "price": 2.8232,
+        "change24h": 3.3099999999999996,
+        "volume24h": 7612139.536292,
         "marketCap": null
       },
       {
-        "symbol": "ASTER",
-        "price": 0.4035,
-        "change24h": 0.8200000000000001,
-        "volume24h": 14302400.893716,
+        "symbol": "MUX",
+        "price": 726.35,
+        "change24h": 2.8899999999999997,
+        "volume24h": 5839917.21036,
+        "marketCap": null
+      },
+      {
+        "symbol": "PAXG",
+        "price": 3753.61,
+        "change24h": 1.52,
+        "volume24h": 6404397.848473493,
+        "marketCap": null
+      },
+      {
+        "symbol": "XAUT",
+        "price": 3752.75,
+        "change24h": 1.41,
+        "volume24h": 2308497.558132,
         "marketCap": null
       }
     ]
