@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-07T18:55:36.908229+00:00",
+  "updated": "2026-12-08T17:58:10.972917+00:00",
   "sources": {
     "Binance": [
       {
-        "symbol": "ESP",
-        "price": 0.11119,
-        "change24h": 19.675,
-        "volume24h": 18002988.4596,
+        "symbol": "EDEN",
+        "price": 0.08674,
+        "change24h": 122.125,
+        "volume24h": 26241755.899811,
         "marketCap": null
       },
       {
-        "symbol": "SOXSB",
-        "price": 52.34,
-        "change24h": 16.518,
-        "volume24h": 10267204.5186,
+        "symbol": "PORTAL",
+        "price": 0.01726,
+        "change24h": 81.684,
+        "volume24h": 12467457.771899,
         "marketCap": null
       },
       {
         "symbol": "SAPIEN",
-        "price": 0.03035,
-        "change24h": 15.795,
-        "volume24h": 6474262.987326,
+        "price": 0.0371,
+        "change24h": 23.461,
+        "volume24h": 3678630.119868,
         "marketCap": null
       },
       {
-        "symbol": "MUBARAK",
-        "price": 0.02721,
-        "change24h": 14.762,
-        "volume24h": 5673131.680859,
+        "symbol": "INIT",
+        "price": 0.14276,
+        "change24h": 23.048,
+        "volume24h": 15744615.583422,
         "marketCap": null
       },
       {
-        "symbol": "SOPH",
-        "price": 0.0007,
-        "change24h": 12.903,
-        "volume24h": 3655296.53725,
+        "symbol": "NMR",
+        "price": 7.62,
+        "change24h": 22.115,
+        "volume24h": 8382251.8903,
         "marketCap": null
       },
       {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "price": 0.4805,
-        "change24h": 10.232,
-        "volume24h": 7883309.64103,
+        "symbol": "ACT",
+        "price": 0.0117,
+        "change24h": 21.622,
+        "volume24h": 2412549.318834,
         "marketCap": null
       },
       {
-        "symbol": "ACE",
-        "price": 0.0737,
-        "change24h": 9.347,
-        "volume24h": 3009305.24936,
+        "symbol": "WIN",
+        "price": 5.272e-05,
+        "change24h": 17.208,
+        "volume24h": 19660875.38871172,
         "marketCap": null
       },
       {
-        "symbol": "A",
-        "price": 0.056,
-        "change24h": 9.162,
-        "volume24h": 3424013.77146,
+        "symbol": "1000CHEEMS",
+        "price": 0.000393,
+        "change24h": 14.912,
+        "volume24h": 2180126.93028,
         "marketCap": null
       },
       {
-        "symbol": "COINB",
-        "price": 97.88,
-        "change24h": 8.719,
-        "volume24h": 2292588.55108,
+        "symbol": "MARSCOIN",
+        "price": 0.0369,
+        "change24h": 12.844,
+        "volume24h": 5741439.30173,
         "marketCap": null
       },
       {
-        "symbol": "ONE",
-        "price": 0.000907,
-        "change24h": 8.493,
-        "volume24h": 3475197.9167259,
+        "symbol": "LINEA",
+        "price": 0.001858,
+        "change24h": 11.191,
+        "volume24h": 2148404.957178,
         "marketCap": null
       }
     ],
     "KuCoin": [
       {
-        "symbol": "BLESS",
-        "price": 0.02437,
-        "change24h": 63.55,
-        "volume24h": 2128955.312508,
+        "symbol": "EDEN",
+        "price": 0.0867,
+        "change24h": 122.86999999999999,
+        "volume24h": 2316264.435598,
         "marketCap": null
       },
       {
-        "symbol": "EVAA",
-        "price": 0.4234,
-        "change24h": 45.69,
-        "volume24h": 6354982.180668,
-        "marketCap": null
-      },
-      {
-        "symbol": "SKYAI",
-        "price": 0.03761,
-        "change24h": 30.86,
-        "volume24h": 5882611.645794,
-        "marketCap": null
-      },
-      {
-        "symbol": "ELSA",
-        "price": 0.11377,
-        "change24h": 27.029999999999998,
-        "volume24h": 14720003.169616,
+        "symbol": "ZETA",
+        "price": 0.06246,
+        "change24h": 21.37,
+        "volume24h": 3566485.180566384,
         "marketCap": null
       },
       {
         "symbol": "PIEVERSE",
-        "price": 3.8342,
-        "change24h": 12.280000000000001,
-        "volume24h": 13809885.13262,
+        "price": 4.1912,
+        "change24h": 11.73,
+        "volume24h": 13945424.427962,
         "marketCap": null
       },
       {
-        "symbol": "FIGHT",
-        "price": 0.023342,
-        "change24h": 8.62,
-        "volume24h": 2224760.717172,
+        "symbol": "ENA",
+        "price": 0.0979,
+        "change24h": 9.629999999999999,
+        "volume24h": 10783085.834188,
         "marketCap": null
       },
       {
-        "symbol": "PEPE",
-        "price": 3.635e-06,
-        "change24h": 3.94,
-        "volume24h": 24114516.256792925,
+        "symbol": "AAVE",
+        "price": 90.562,
+        "change24h": 6.959999999999999,
+        "volume24h": 5968412.9717154,
         "marketCap": null
       },
       {
-        "symbol": "XLM",
-        "price": 0.1225,
-        "change24h": 3.81,
-        "volume24h": 2013467.307074,
+        "symbol": "NEAR",
+        "price": 2.9571,
+        "change24h": 6.76,
+        "volume24h": 16366819.416692764,
         "marketCap": null
       },
       {
-        "symbol": "BTC",
-        "price": 47648.5,
-        "change24h": 3.5900000000000003,
-        "volume24h": 371450966.2063824,
+        "symbol": "DNA",
+        "price": 0.14992,
+        "change24h": 5.6000000000000005,
+        "volume24h": 2004467.470988,
         "marketCap": null
       },
       {
-        "symbol": "XRP",
-        "price": 0.7915,
-        "change24h": 3.0300000000000002,
-        "volume24h": 142708540.50677755,
+        "symbol": "XDC",
+        "price": 0.02569,
+        "change24h": 4.130000000000001,
+        "volume24h": 2886412.906531876,
+        "marketCap": null
+      },
+      {
+        "symbol": "EVAA",
+        "price": 0.4391,
+        "change24h": 3.6999999999999997,
+        "volume24h": 2672742.842852,
+        "marketCap": null
+      },
+      {
+        "symbol": "SEI",
+        "price": 0.03147,
+        "change24h": 3.45,
+        "volume24h": 7777598.054108,
         "marketCap": null
       }
     ]
