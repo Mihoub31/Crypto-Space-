@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-16T02:07:28.515243+00:00",
+  "updated": "2026-12-16T16:56:48.792830+00:00",
   "sources": {
     "Binance": [
       {
         "symbol": "FRAX",
-        "price": 0.3162,
-        "change24h": 89.91,
-        "volume24h": 9650147.95317,
+        "price": 0.2897,
+        "change24h": 38.745,
+        "volume24h": 15094265.10111,
         "marketCap": null
       },
       {
-        "symbol": "LUMIA",
-        "price": 0.045,
-        "change24h": 25.348,
-        "volume24h": 4996751.214306,
+        "symbol": "FF",
+        "price": 0.04449,
+        "change24h": 23.515,
+        "volume24h": 7592058.452474,
         "marketCap": null
       },
       {
-        "symbol": "BANK",
-        "price": 0.0119,
-        "change24h": 21.429,
-        "volume24h": 10682250.99142,
+        "symbol": "BARD",
+        "price": 0.0799,
+        "change24h": 20.15,
+        "volume24h": 8623772.02602,
         "marketCap": null
       },
       {
-        "symbol": "ARK",
-        "price": 0.1275,
-        "change24h": 20.17,
-        "volume24h": 14769301.4037,
+        "symbol": "CFX",
+        "price": 0.03332,
+        "change24h": 13.759,
+        "volume24h": 10996721.39253,
         "marketCap": null
       },
       {
         "symbol": "VTHO",
-        "price": 0.00037,
-        "change24h": 17.089,
-        "volume24h": 2250158.371046,
+        "price": 0.000357,
+        "change24h": 12.618,
+        "volume24h": 7032476.495756,
         "marketCap": null
       },
       {
-        "symbol": "DODO",
-        "price": 0.04025,
-        "change24h": 14.379,
-        "volume24h": 3627902.392797,
+        "symbol": "SNXXB",
+        "price": 15.61,
+        "change24h": 10.24,
+        "volume24h": 5276399.9688,
         "marketCap": null
       },
       {
-        "symbol": "S",
-        "price": 0.02618,
-        "change24h": 13.678,
-        "volume24h": 3612767.841533,
+        "symbol": "CATI",
+        "price": 0.03263,
+        "change24h": 8.011,
+        "volume24h": 2006200.947734,
         "marketCap": null
       },
       {
-        "symbol": "ACT",
-        "price": 0.00766,
-        "change24h": 9.585,
-        "volume24h": 3374533.877683,
+        "symbol": "TRUMP",
+        "price": 0.794,
+        "change24h": 6.434,
+        "volume24h": 17032482.911311,
         "marketCap": null
       },
       {
-        "symbol": "STRK",
-        "price": 0.04362,
-        "change24h": 9.515,
-        "volume24h": 44042331.2988775,
+        "symbol": "MMT",
+        "price": 0.109,
+        "change24h": 6.031,
+        "volume24h": 2367389.67245,
         "marketCap": null
       },
       {
-        "symbol": "KAIA",
-        "price": 0.0282,
-        "change24h": 9.302,
-        "volume24h": 2071896.47637,
+        "symbol": "IMX",
+        "price": 0.0708,
+        "change24h": 5.988,
+        "volume24h": 3936799.44831,
         "marketCap": null
       }
     ],
     "KuCoin": [
       {
-        "symbol": "GEN",
-        "price": 0.02893,
-        "change24h": 62.07,
-        "volume24h": 24052155.212212,
+        "symbol": "JELLYJELLY",
+        "price": 0.06888,
+        "change24h": 22.64,
+        "volume24h": 6632740.539752,
         "marketCap": null
       },
       {
-        "symbol": "VERITY",
-        "price": 0.0299,
-        "change24h": 15.440000000000001,
-        "volume24h": 2997220.39707,
+        "symbol": "IDOL",
+        "price": 0.02646,
+        "change24h": 18.33,
+        "volume24h": 2544652.0676,
         "marketCap": null
       },
       {
-        "symbol": "ASTER",
-        "price": 0.4003,
-        "change24h": 7.26,
-        "volume24h": 13231942.187164,
+        "symbol": "TRUMP",
+        "price": 0.795,
+        "change24h": 6.710000000000001,
+        "volume24h": 5691025.75032,
         "marketCap": null
       },
       {
-        "symbol": "LTC",
-        "price": 41.53,
-        "change24h": 4.6,
-        "volume24h": 22366954.0621,
+        "symbol": "WIF",
+        "price": 0.1034,
+        "change24h": 4.859999999999999,
+        "volume24h": 7907627.54476632,
         "marketCap": null
       },
       {
-        "symbol": "NEAR",
-        "price": 2.3664,
-        "change24h": 4.36,
-        "volume24h": 18707522.35239662,
+        "symbol": "PIEVERSE",
+        "price": 4.5247,
+        "change24h": 2.8400000000000003,
+        "volume24h": 11699919.908362,
         "marketCap": null
       },
       {
         "symbol": "TAKE",
-        "price": 0.0462,
-        "change24h": 2.8899999999999997,
-        "volume24h": 3719102.232812,
+        "price": 0.04662,
+        "change24h": 2.41,
+        "volume24h": 2712239.936004,
         "marketCap": null
       },
       {
-        "symbol": "HYPE",
-        "price": 62.144,
-        "change24h": 2.26,
-        "volume24h": 2811940.73022,
+        "symbol": "LTC",
+        "price": 40.46,
+        "change24h": 2.32,
+        "volume24h": 22213548.35998,
         "marketCap": null
       },
       {
         "symbol": "TAO",
-        "price": 146.19,
+        "price": 147.83,
+        "change24h": 2.32,
+        "volume24h": 16808792.557088,
+        "marketCap": null
+      },
+      {
+        "symbol": "PEPE",
+        "price": 3.556e-06,
         "change24h": 2.03,
-        "volume24h": 19623128.260712,
+        "volume24h": 18702627.209943566,
         "marketCap": null
       },
       {
-        "symbol": "DOT",
-        "price": 0.5446,
-        "change24h": 1.9,
-        "volume24h": 20187999.37356956,
-        "marketCap": null
-      },
-      {
-        "symbol": "METAX",
-        "price": 653.48,
-        "change24h": 1.58,
-        "volume24h": 2562872.10932,
+        "symbol": "HYPE",
+        "price": 61.949,
+        "change24h": 0.45999999999999996,
+        "volume24h": 2608306.4646,
         "marketCap": null
       }
     ]
