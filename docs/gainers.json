@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-16T16:56:48.792830+00:00",
+  "updated": "2026-12-17T12:43:42.729800+00:00",
   "sources": {
     "Binance": [
       {
-        "symbol": "FRAX",
-        "price": 0.2897,
-        "change24h": 38.745,
-        "volume24h": 15094265.10111,
-        "marketCap": null
-      },
-      {
-        "symbol": "FF",
-        "price": 0.04449,
-        "change24h": 23.515,
-        "volume24h": 7592058.452474,
-        "marketCap": null
-      },
-      {
-        "symbol": "BARD",
-        "price": 0.0799,
-        "change24h": 20.15,
-        "volume24h": 8623772.02602,
-        "marketCap": null
-      },
-      {
-        "symbol": "CFX",
-        "price": 0.03332,
-        "change24h": 13.759,
-        "volume24h": 10996721.39253,
-        "marketCap": null
-      },
-      {
-        "symbol": "VTHO",
-        "price": 0.000357,
-        "change24h": 12.618,
-        "volume24h": 7032476.495756,
+        "symbol": "NOT",
+        "price": 0.000337,
+        "change24h": 51.121,
+        "volume24h": 20820723.624477,
         "marketCap": null
       },
       {
         "symbol": "SNXXB",
-        "price": 15.61,
-        "change24h": 10.24,
-        "volume24h": 5276399.9688,
+        "price": 18.25,
+        "change24h": 24.914,
+        "volume24h": 5045107.8925,
         "marketCap": null
       },
       {
-        "symbol": "CATI",
-        "price": 0.03263,
-        "change24h": 8.011,
-        "volume24h": 2006200.947734,
+        "symbol": "EGLD",
+        "price": 2.202,
+        "change24h": 22.811,
+        "volume24h": 5093413.12164,
         "marketCap": null
       },
       {
-        "symbol": "TRUMP",
-        "price": 0.794,
-        "change24h": 6.434,
-        "volume24h": 17032482.911311,
+        "symbol": "INIT",
+        "price": 0.20373,
+        "change24h": 21.376,
+        "volume24h": 16294626.753416,
         "marketCap": null
       },
       {
-        "symbol": "MMT",
-        "price": 0.109,
-        "change24h": 6.031,
-        "volume24h": 2367389.67245,
+        "symbol": "SOXLB",
+        "price": 39.77,
+        "change24h": 18.117,
+        "volume24h": 45254704.13085,
         "marketCap": null
       },
       {
-        "symbol": "IMX",
-        "price": 0.0708,
-        "change24h": 5.988,
-        "volume24h": 3936799.44831,
+        "symbol": "SENT",
+        "price": 0.0272,
+        "change24h": 17.241,
+        "volume24h": 3644532.85849,
+        "marketCap": null
+      },
+      {
+        "symbol": "FF",
+        "price": 0.04493,
+        "change24h": 16.248,
+        "volume24h": 12379165.708346,
+        "marketCap": null
+      },
+      {
+        "symbol": "MOVR",
+        "price": 0.205,
+        "change24h": 15.169,
+        "volume24h": 3968587.650103,
+        "marketCap": null
+      },
+      {
+        "symbol": "ENA",
+        "price": 0.1132,
+        "change24h": 13.2,
+        "volume24h": 38682175.91911,
+        "marketCap": null
+      },
+      {
+        "symbol": "SNDKB",
+        "price": 96.51,
+        "change24h": 12.561,
+        "volume24h": 12288289.441,
         "marketCap": null
       }
     ],
     "KuCoin": [
       {
-        "symbol": "JELLYJELLY",
-        "price": 0.06888,
-        "change24h": 22.64,
-        "volume24h": 6632740.539752,
+        "symbol": "ENA",
+        "price": 0.1133,
+        "change24h": 13.3,
+        "volume24h": 11233322.823685661,
         "marketCap": null
       },
       {
-        "symbol": "IDOL",
-        "price": 0.02646,
-        "change24h": 18.33,
-        "volume24h": 2544652.0676,
+        "symbol": "ELSA",
+        "price": 0.10878,
+        "change24h": 12.23,
+        "volume24h": 12253702.667466,
         "marketCap": null
       },
       {
-        "symbol": "TRUMP",
-        "price": 0.795,
-        "change24h": 6.710000000000001,
-        "volume24h": 5691025.75032,
+        "symbol": "LINK",
+        "price": 7.5054,
+        "change24h": 8.39,
+        "volume24h": 8539524.17093304,
         "marketCap": null
       },
       {
-        "symbol": "WIF",
-        "price": 0.1034,
-        "change24h": 4.859999999999999,
-        "volume24h": 7907627.54476632,
+        "symbol": "SUI",
+        "price": 0.5632,
+        "change24h": 7.93,
+        "volume24h": 14080697.82898,
         "marketCap": null
       },
       {
-        "symbol": "PIEVERSE",
-        "price": 4.5247,
-        "change24h": 2.8400000000000003,
-        "volume24h": 11699919.908362,
+        "symbol": "ZEC",
+        "price": 669.0,
+        "change24h": 7.7700000000000005,
+        "volume24h": 25088150.39963093,
         "marketCap": null
       },
       {
-        "symbol": "TAKE",
-        "price": 0.04662,
-        "change24h": 2.41,
-        "volume24h": 2712239.936004,
-        "marketCap": null
-      },
-      {
-        "symbol": "LTC",
-        "price": 40.46,
-        "change24h": 2.32,
-        "volume24h": 22213548.35998,
+        "symbol": "AAVE",
+        "price": 92.026,
+        "change24h": 7.470000000000001,
+        "volume24h": 5469806.9272724,
         "marketCap": null
       },
       {
         "symbol": "TAO",
-        "price": 147.83,
-        "change24h": 2.32,
-        "volume24h": 16808792.557088,
+        "price": 161.03,
+        "change24h": 6.9,
+        "volume24h": 16650410.411368,
         "marketCap": null
       },
       {
-        "symbol": "PEPE",
-        "price": 3.556e-06,
-        "change24h": 2.03,
-        "volume24h": 18702627.209943566,
+        "symbol": "AVAX",
+        "price": 5.954,
+        "change24h": 6.68,
+        "volume24h": 9347916.600961,
         "marketCap": null
       },
       {
-        "symbol": "HYPE",
-        "price": 61.949,
-        "change24h": 0.45999999999999996,
-        "volume24h": 2608306.4646,
+        "symbol": "SEI",
+        "price": 0.0304,
+        "change24h": 6.510000000000001,
+        "volume24h": 9878078.982574,
+        "marketCap": null
+      },
+      {
+        "symbol": "JELLYJELLY",
+        "price": 0.06772,
+        "change24h": 6.47,
+        "volume24h": 5528919.41042,
         "marketCap": null
       }
     ]
