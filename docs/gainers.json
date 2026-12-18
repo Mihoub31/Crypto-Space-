@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-17T12:43:42.729800+00:00",
+  "updated": "2026-12-18T12:21:52.418397+00:00",
   "sources": {
     "Binance": [
       {
-        "symbol": "NOT",
-        "price": 0.000337,
-        "change24h": 51.121,
-        "volume24h": 20820723.624477,
-        "marketCap": null
-      },
-      {
-        "symbol": "SNXXB",
-        "price": 18.25,
-        "change24h": 24.914,
-        "volume24h": 5045107.8925,
-        "marketCap": null
-      },
-      {
-        "symbol": "EGLD",
-        "price": 2.202,
-        "change24h": 22.811,
-        "volume24h": 5093413.12164,
+        "symbol": "LISTA",
+        "price": 0.1176,
+        "change24h": 37.866,
+        "volume24h": 4102177.1422,
         "marketCap": null
       },
       {
         "symbol": "INIT",
-        "price": 0.20373,
-        "change24h": 21.376,
-        "volume24h": 16294626.753416,
+        "price": 0.25191,
+        "change24h": 26.952,
+        "volume24h": 20003183.260423,
+        "marketCap": null
+      },
+      {
+        "symbol": "EDEN",
+        "price": 0.069,
+        "change24h": 22.102,
+        "volume24h": 11971577.651694,
+        "marketCap": null
+      },
+      {
+        "symbol": "ZIL",
+        "price": 0.000873,
+        "change24h": 19.1,
+        "volume24h": 2056441.0282336,
+        "marketCap": null
+      },
+      {
+        "symbol": "MMT",
+        "price": 0.1408,
+        "change24h": 17.041,
+        "volume24h": 7412641.06818,
+        "marketCap": null
+      },
+      {
+        "symbol": "EIGEN",
+        "price": 0.0754,
+        "change24h": 12.37,
+        "volume24h": 3646083.937524,
+        "marketCap": null
+      },
+      {
+        "symbol": "EGLD",
+        "price": 2.44,
+        "change24h": 11.212,
+        "volume24h": 7590657.16453,
         "marketCap": null
       },
       {
         "symbol": "SOXLB",
-        "price": 39.77,
-        "change24h": 18.117,
-        "volume24h": 45254704.13085,
+        "price": 43.51,
+        "change24h": 9.13,
+        "volume24h": 50618026.5565,
         "marketCap": null
       },
       {
-        "symbol": "SENT",
-        "price": 0.0272,
-        "change24h": 17.241,
-        "volume24h": 3644532.85849,
+        "symbol": "SKY",
+        "price": 0.04738,
+        "change24h": 9.045,
+        "volume24h": 4436044.70824,
         "marketCap": null
       },
       {
-        "symbol": "FF",
-        "price": 0.04493,
-        "change24h": 16.248,
-        "volume24h": 12379165.708346,
-        "marketCap": null
-      },
-      {
-        "symbol": "MOVR",
-        "price": 0.205,
-        "change24h": 15.169,
-        "volume24h": 3968587.650103,
-        "marketCap": null
-      },
-      {
-        "symbol": "ENA",
-        "price": 0.1132,
-        "change24h": 13.2,
-        "volume24h": 38682175.91911,
-        "marketCap": null
-      },
-      {
-        "symbol": "SNDKB",
-        "price": 96.51,
-        "change24h": 12.561,
-        "volume24h": 12288289.441,
+        "symbol": "NMR",
+        "price": 9.09,
+        "change24h": 8.862,
+        "volume24h": 2149836.6113,
         "marketCap": null
       }
     ],
     "KuCoin": [
       {
-        "symbol": "ENA",
-        "price": 0.1133,
-        "change24h": 13.3,
-        "volume24h": 11233322.823685661,
+        "symbol": "STRN",
+        "price": 0.06289,
+        "change24h": 10.31,
+        "volume24h": 8368408.6683,
         "marketCap": null
       },
       {
-        "symbol": "ELSA",
-        "price": 0.10878,
-        "change24h": 12.23,
-        "volume24h": 12253702.667466,
+        "symbol": "PREDICT",
+        "price": 0.7294,
+        "change24h": 5.0200000000000005,
+        "volume24h": 14443688.262782,
+        "marketCap": null
+      },
+      {
+        "symbol": "PIEVERSE",
+        "price": 4.2678,
+        "change24h": 4.0,
+        "volume24h": 11813703.492002,
+        "marketCap": null
+      },
+      {
+        "symbol": "METAX",
+        "price": 696.45,
+        "change24h": 2.79,
+        "volume24h": 14002688.69306,
+        "marketCap": null
+      },
+      {
+        "symbol": "GOOGLON",
+        "price": 278.49,
+        "change24h": 2.1999999999999997,
+        "volume24h": 7181260.31556,
+        "marketCap": null
+      },
+      {
+        "symbol": "WIF",
+        "price": 0.1114,
+        "change24h": 1.27,
+        "volume24h": 14501443.20954426,
         "marketCap": null
       },
       {
         "symbol": "LINK",
-        "price": 7.5054,
-        "change24h": 8.39,
-        "volume24h": 8539524.17093304,
+        "price": 7.5644,
+        "change24h": 0.89,
+        "volume24h": 8032155.81203218,
         "marketCap": null
       },
       {
-        "symbol": "SUI",
-        "price": 0.5632,
-        "change24h": 7.93,
-        "volume24h": 14080697.82898,
+        "symbol": "ENA",
+        "price": 0.114,
+        "change24h": 0.52,
+        "volume24h": 12314462.989620874,
         "marketCap": null
       },
       {
-        "symbol": "ZEC",
-        "price": 669.0,
-        "change24h": 7.7700000000000005,
-        "volume24h": 25088150.39963093,
+        "symbol": "ARB",
+        "price": 0.1038,
+        "change24h": 0.48,
+        "volume24h": 23762756.16556502,
         "marketCap": null
       },
       {
-        "symbol": "AAVE",
-        "price": 92.026,
-        "change24h": 7.470000000000001,
-        "volume24h": 5469806.9272724,
-        "marketCap": null
-      },
-      {
-        "symbol": "TAO",
-        "price": 161.03,
-        "change24h": 6.9,
-        "volume24h": 16650410.411368,
-        "marketCap": null
-      },
-      {
-        "symbol": "AVAX",
-        "price": 5.954,
-        "change24h": 6.68,
-        "volume24h": 9347916.600961,
-        "marketCap": null
-      },
-      {
-        "symbol": "SEI",
-        "price": 0.0304,
-        "change24h": 6.510000000000001,
-        "volume24h": 9878078.982574,
-        "marketCap": null
-      },
-      {
-        "symbol": "JELLYJELLY",
-        "price": 0.06772,
-        "change24h": 6.47,
-        "volume24h": 5528919.41042,
+        "symbol": "UNI",
+        "price": 4.026,
+        "change24h": 0.33999999999999997,
+        "volume24h": 9985491.376557697,
         "marketCap": null
       }
     ]
