@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-23T13:28:25.275959+00:00",
+  "updated": "2026-12-24T13:35:40.397876+00:00",
   "sources": {
     "Binance": [
       {
-        "symbol": "DIA",
-        "price": 0.1975,
-        "change24h": 98.293,
-        "volume24h": 15515596.03111,
+        "symbol": "ZIL",
+        "price": 0.001231,
+        "change24h": 33.514,
+        "volume24h": 8217933.2113372,
         "marketCap": null
       },
       {
-        "symbol": "TOWNS",
-        "price": 0.000729,
-        "change24h": 37.547,
-        "volume24h": 10526063.258257,
+        "symbol": "ARPA",
+        "price": 0.00824,
+        "change24h": 20.999,
+        "volume24h": 3125823.368743,
         "marketCap": null
       },
       {
-        "symbol": "HOME",
-        "price": 0.00759,
-        "change24h": 24.02,
-        "volume24h": 21525595.89169,
+        "symbol": "PUMP",
+        "price": 0.002989,
+        "change24h": 15.808,
+        "volume24h": 16609677.408445,
         "marketCap": null
       },
       {
-        "symbol": "ZEC",
-        "price": 730.1,
-        "change24h": 20.221,
-        "volume24h": 346529334.83312,
+        "symbol": "BMT",
+        "price": 0.01632,
+        "change24h": 13.966,
+        "volume24h": 7772014.778303,
         "marketCap": null
       },
       {
-        "symbol": "BNCB",
-        "price": 2.93,
-        "change24h": 18.145,
-        "volume24h": 4446746.113,
-        "marketCap": null
-      },
-      {
-        "symbol": "MON",
-        "price": 0.008629,
-        "change24h": 16.388,
-        "volume24h": 4945408.582755,
+        "symbol": "PLUME",
+        "price": 0.00894,
+        "change24h": 13.165,
+        "volume24h": 2253489.03777,
         "marketCap": null
       },
       {
         "symbol": "STRK",
-        "price": 0.05318,
-        "change24h": 15.911,
-        "volume24h": 36495282.9637672,
+        "price": 0.05998,
+        "change24h": 13.021,
+        "volume24h": 21941453.459601,
         "marketCap": null
       },
       {
-        "symbol": "WLFI",
-        "price": 0.0067,
-        "change24h": 13.559,
-        "volume24h": 5459361.1757,
+        "symbol": "MARSCOIN",
+        "price": 0.0431,
+        "change24h": 11.082,
+        "volume24h": 2194246.22518,
         "marketCap": null
       },
       {
-        "symbol": "MMT",
-        "price": 0.1476,
-        "change24h": 11.903,
-        "volume24h": 5402153.52462,
+        "symbol": "ENA",
+        "price": 0.1326,
+        "change24h": 10.408,
+        "volume24h": 37614616.866481,
         "marketCap": null
       },
       {
-        "symbol": "TRUMP",
-        "price": 0.765,
-        "change24h": 7.595,
-        "volume24h": 6020864.587061,
+        "symbol": "ANTB",
+        "price": 155.15,
+        "change24h": 10.223,
+        "volume24h": 14315288.28524,
+        "marketCap": null
+      },
+      {
+        "symbol": "WLD",
+        "price": 0.2679,
+        "change24h": 9.035,
+        "volume24h": 17574227.63441,
         "marketCap": null
       }
     ],
     "KuCoin": [
       {
-        "symbol": "NEA",
-        "price": 0.0418444,
-        "change24h": 4921.52,
-        "volume24h": 4012054.4660818,
-        "marketCap": null
-      },
-      {
-        "symbol": "ZEC",
-        "price": 728.307,
-        "change24h": 19.54,
-        "volume24h": 19814340.786114037,
-        "marketCap": null
-      },
-      {
-        "symbol": "TRUMP",
-        "price": 0.765,
-        "change24h": 7.290000000000001,
-        "volume24h": 11249692.3736,
-        "marketCap": null
-      },
-      {
-        "symbol": "DOGE",
-        "price": 0.04975,
-        "change24h": 5.2,
-        "volume24h": 17888605.536651827,
-        "marketCap": null
-      },
-      {
-        "symbol": "SKYAI",
-        "price": 0.11173,
-        "change24h": 5.050000000000001,
-        "volume24h": 5550769.443008,
-        "marketCap": null
-      },
-      {
-        "symbol": "BTC",
-        "price": 47213.4,
-        "change24h": 4.37,
-        "volume24h": 432481152.49054354,
-        "marketCap": null
-      },
-      {
-        "symbol": "DOT",
-        "price": 0.548,
-        "change24h": 4.3,
-        "volume24h": 14368556.59630318,
-        "marketCap": null
-      },
-      {
-        "symbol": "WIF",
-        "price": 0.1091,
-        "change24h": 4.0,
-        "volume24h": 10982204.99690768,
+        "symbol": "ENA",
+        "price": 0.1326,
+        "change24h": 10.5,
+        "volume24h": 12345731.85435,
         "marketCap": null
       },
       {
         "symbol": "ARB",
-        "price": 0.1046,
-        "change24h": 3.8699999999999997,
-        "volume24h": 25586742.2956972,
+        "price": 0.1111,
+        "change24h": 6.72,
+        "volume24h": 20622554.0679165,
         "marketCap": null
       },
       {
-        "symbol": "ASTER",
-        "price": 0.4096,
-        "change24h": 3.5900000000000003,
-        "volume24h": 17509865.77728,
+        "symbol": "UNI",
+        "price": 4.4837,
+        "change24h": 6.460000000000001,
+        "volume24h": 10303331.02597738,
+        "marketCap": null
+      },
+      {
+        "symbol": "AAVE",
+        "price": 94.831,
+        "change24h": 5.7299999999999995,
+        "volume24h": 2939638.6707088,
+        "marketCap": null
+      },
+      {
+        "symbol": "AVAX",
+        "price": 5.967,
+        "change24h": 5.66,
+        "volume24h": 10217512.8946768,
+        "marketCap": null
+      },
+      {
+        "symbol": "WIF",
+        "price": 0.115,
+        "change24h": 5.6000000000000005,
+        "volume24h": 11230573.56396772,
+        "marketCap": null
+      },
+      {
+        "symbol": "ZEC",
+        "price": 759.485,
+        "change24h": 5.0,
+        "volume24h": 18337756.2980354,
+        "marketCap": null
+      },
+      {
+        "symbol": "PREDICT",
+        "price": 0.7186,
+        "change24h": 4.79,
+        "volume24h": 13150577.660962,
+        "marketCap": null
+      },
+      {
+        "symbol": "TAO",
+        "price": 169.8,
+        "change24h": 4.35,
+        "volume24h": 14730946.587036,
+        "marketCap": null
+      },
+      {
+        "symbol": "PIEVERSE",
+        "price": 4.0218,
+        "change24h": 4.2299999999999995,
+        "volume24h": 12300354.584566,
         "marketCap": null
       }
     ]
